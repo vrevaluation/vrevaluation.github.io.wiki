@@ -5,4 +5,4 @@ Welcome to these guidelines for conducting studies using selection and manipulat
 If you want to contribute, please go to [vrevaluation.github.io][homepage] for more information and read our [Code of Conduct](coc).
 
 [homepage]: https://vrevaluation.github.io/
-[coc]: https://github.com/TorSalve/vrevaluation-test/wiki/Code-of-conduct
+[coc]: https://github.com/vrevaluation/vrevaluation.github.io/wiki/Code-of-conduct
